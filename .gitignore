@@ -1,0 +1,76 @@
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+ENV/
+
+# Cache e arquivos compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Ferramentas de teste, lint e tipagem
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Bancos vetoriais, índices e caches comuns em projetos RAG
+chroma_db/
+chroma/
+faiss_index/
+vectorstore/
+qdrant_storage/
+*.faiss
+*.index
+*.sqlite3
+*.db
+*.pkl
+*.pickle
+.cache/
+
+# Logs e arquivos temporários
+*.log
+logs/
+tmp/
+temp/
+
+# Arquivos de sistema operacional e editores/IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Descomente a linha abaixo caso não queira subir PDFs privados ou pesados para o GitHub
+# data/*.pdf
